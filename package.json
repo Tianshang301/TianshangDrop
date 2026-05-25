@@ -1,5 +1,5 @@
 {
-  "name": "airdrop-web",
+  "name": "tianshangdrop",
   "version": "1.0.0",
   "description": "基于WebRTC的跨平台文件传输工具",
   "main": "server.js",

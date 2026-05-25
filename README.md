@@ -4,7 +4,7 @@
 
 ---
 
-# 📁 AirDrop Web
+# 📁 TianshangDrop
 
 A browser-based, peer-to-peer file transfer tool powered by WebRTC. Transfer files between any devices—no apps, no cables, just open and share.
 
@@ -33,7 +33,7 @@ A browser-based, peer-to-peer file transfer tool powered by WebRTC. Transfer fil
 ## 📁 Project Structure
 
 ```
-airdrop-web/
+tianshangdrop/
 ├── README.md                  # This file
 ├── README-zh_CN.md            # 中文说明
 ├── package.json               # Dependencies
@@ -57,8 +57,8 @@ airdrop-web/
 ### Run
 
 ```bash
-git clone https://github.com/Tianshang301/AirDrop-Web.git
-cd AirDrop-Web
+git clone https://github.com/Tianshang301/TianshangDrop.git
+cd TianshangDrop
 npm install
 npm start
 ```

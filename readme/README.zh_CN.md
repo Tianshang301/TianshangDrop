@@ -1,4 +1,4 @@
-# 📁 AirDrop Web
+# 📁 TianshangDrop
 
 基于 WebRTC 的浏览器端点对点文件传输工具。无需安装任何应用、无需数据线，打开网页即可在任意设备间传输文件。
 
@@ -27,7 +27,7 @@
 ## 📁 项目结构
 
 ```
-airdrop-web/
+tianshangdrop/
 ├── README.md                  # 英文说明
 ├── README-zh_CN.md            # 中文说明
 ├── package.json               # 依赖配置
@@ -51,8 +51,8 @@ airdrop-web/
 ### 运行
 
 ```bash
-git clone https://github.com/Tianshang301/AirDrop-Web.git
-cd AirDrop-Web
+git clone https://github.com/Tianshang301/TianshangDrop.git
+cd TianshangDrop
 npm install
 npm start
 ```
