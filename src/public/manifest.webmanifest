@@ -1,0 +1,18 @@
+{
+  "name": "TianshangDrop",
+  "short_name": "TianshangDrop",
+  "description": "基于 WebRTC 的浏览器端点对点文件与文本传输工具",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#667eea",
+  "theme_color": "#667eea",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

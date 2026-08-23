@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#667eea" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <title>TianshangDrop - 跨平台文件传输</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>📁 TianshangDrop</h1>
+        <p>同一局域网下的文件与文本传输工具</p>
+      </div>
+      <div class="content">
+        <div id="joinArea">
+          <div class="room-input">
+            <input type="text" id="roomInput" placeholder="输入房间号" maxlength="6" />
+          </div>
+          <div class="room-input">
+            <input
+              type="password"
+              id="roomPasswordInput"
+              placeholder="房间密码（可选，两端一致以启用端到端加密）"
+            />
+          </div>
+          <button class="btn btn-primary" id="joinBtn">连接</button>
+          <div id="e2eeBadge" class="e2ee-badge hidden"></div>
+          <div id="qrCodeArea" class="qr-area hidden">
+            <div id="qrCodeContainer" class="qr-code"></div>
+            <p class="qr-tip">用手机扫码快速连接</p>
+            <button class="btn btn-secondary" id="hideQrBtn">关闭二维码</button>
+          </div>
+        </div>
+        <div id="ipInputArea" class="hidden">
+          <div class="room-input">
+            <input
+              type="text"
+              id="serverIpInput"
+              placeholder="服务器IP地址"
+              style="text-align: left"
+            />
+          </div>
+          <button class="btn btn-primary" id="setIpBtn">确认连接</button>
+        </div>
+        <div id="statusArea" class="status waiting hidden"></div>
+        <div id="fileArea" class="file-area">
+          <div class="file-select" id="fileSelect">
+            <input type="file" id="fileInput" multiple />
+            <input type="file" id="folderInput" webkitdirectory multiple />
+            <div class="file-icon">📄</div>
+            <div>点击选择或拖拽文件 / 文件夹到此处</div>
+            <div style="font-size: 12px; color: #999; margin-top: 5px">支持任意大小文件</div>
+            <div class="file-actions">
+              <button class="btn-secondary file-action-btn" id="pickFileBtn">选择文件</button>
+              <button class="btn-secondary file-action-btn" id="pickFolderBtn">选择文件夹</button>
+            </div>
+          </div>
+          <div class="queue-area" id="queueArea">
+            <div class="queue-header">
+              <span class="queue-title">待发送文件</span>
+              <span class="queue-count" id="queueCount">0 个文件</span>
+            </div>
+            <div class="queue-list" id="queueList"></div>
+          </div>
+          <button class="btn btn-primary" id="sendBtn" disabled>发送文件</button>
+          <div class="file-list" id="sendFileList"></div>
+          <div class="received-files">
+            <div class="received-header">
+              <h3>接收的文件</h3>
+              <button class="zip-btn hidden" id="zipBtn">📦 打包下载 ZIP</button>
+            </div>
+            <div id="receivedList"></div>
+          </div>
+          <div class="text-panel">
+            <h3 class="panel-title">📝 文本同步</h3>
+            <div class="text-messages" id="textMessages"></div>
+            <div class="text-input-row">
+              <textarea
+                id="textInput"
+                rows="2"
+                placeholder="输入要发送的文本… (Ctrl+Enter 发送，对端自动复制)"
+              ></textarea>
+              <button class="btn-primary text-send-btn" id="textSendBtn" disabled>发送</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/main.ts"></script>
+  </body>
+</html>
