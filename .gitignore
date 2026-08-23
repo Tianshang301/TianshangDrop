@@ -3,16 +3,21 @@ node_modules/
 
 # Build outputs
 dist/
+server/dist/
 *.exe
 *.dll
 *.pak
 *.bin
 
-# IDE
-android/.idea/
-android/.gradle/
-android/app/build/
-android/build/
+# Test coverage
+coverage/
+
+# Env
+.env
+.env.local
+
+# Husky internal
+.husky/_/
 
 # Logs
 *.log

@@ -1,0 +1,22 @@
+version: '3.8'
+
+# TianshangDrop 自托管 TURN 中继（跨网络/严格 NAT 场景）
+#
+# 使用方法：
+#   1. 修改 turnserver.conf 中的 static-auth-secret 为随机长字符串
+#   2. docker compose -f deploy/docker-compose.coturn.yml up -d
+#   3. 在 TianshangDrop 的 .env 中配置：
+#      ICE_SERVERS=[{"urls":"stun:stun.l.google.com:19302"},
+#                   {"urls":"turn:YOUR_SERVER_IP:3478","username":"tianshang","credential":"<用 secret 生成的临时凭证>"}]
+#   4. 防火墙放行：3478/tcp+udp 与 49160-49200/udp
+#
+# 凭证生成（HMAC-SHA1 时间有限凭证，与 use-auth-secret 配合）：
+#   echo -n "$EXPIRY_UNIX" | openssl dgst -binary -hmac "$SECRET" | base64
+
+services:
+  coturn:
+    image: coturn/coturn:latest
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      - ./turnserver.conf:/etc/coturn/turnserver.conf:ro
