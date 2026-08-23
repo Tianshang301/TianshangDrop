@@ -3,7 +3,7 @@
 基于 WebRTC 的浏览器端点对点文件传输工具。无需安装任何应用、无需数据线，打开网页即可在任意设备间传输文件。
 
 - en [English](../README.md)
-- zh_CN [简体中文](./README.zh-CN.md)
+- zh-CN [简体中文](./README.zh-CN.md)
 
 ## ✨ 特性
 
@@ -176,8 +176,11 @@ ICE_SERVERS='[{"urls":"stun:stun.l.google.com:19302"},{"urls":"turn:你的IP:347
 ```bash
 npm run lint              # ESLint + Prettier 检查
 npm run typecheck         # 前端与服务端两套 tsconfig 的 --noEmit 检查
-npm test                  # Vitest 单元测试（81 个）
+npm test                  # Vitest 单元测试（数量以运行器实际输出为准）
 npm run test:integration  # 针对真实服务器的 WS 集成测试（7 个用例）
+node scripts/e2e-transfer-probe.cjs
+                          # 双页面真实传输探针（前置：先启动 npm run dev；
+                          # 走系统 Edge 通道，无需下载 chromium）
 npm run build             # 生产构建（前端 + 服务端 bundle）
 ```
 
