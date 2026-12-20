@@ -3,7 +3,7 @@
   "version": "1.1.0",
   "description": "TianshangDrop - 基于 WebRTC 的跨平台 P2P 文件传输工具",
   "private": true,
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "webrtc",
     "file-transfer",
